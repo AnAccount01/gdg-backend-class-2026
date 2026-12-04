@@ -27,7 +27,7 @@ public class AnAccount01 : IStudent
         {
             return "A";
         }
-        else if (score >= 807)
+        else if (score >= 80)
         {
             return "B";
         }
